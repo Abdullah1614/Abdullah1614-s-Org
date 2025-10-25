@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat with Thinking Mode",
+  "description": "A React web application demonstrating Gemini API integration with a 'thinking mode' for complex queries using gemini-2.5-pro and a high thinkingBudget.",
+  "requestFramePermissions": []
+}
